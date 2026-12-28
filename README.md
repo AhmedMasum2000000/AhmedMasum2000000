@@ -2,11 +2,23 @@
 
 <p align="center"><a href="https://open.spotify.com/artist/5Ts3wXXRcpcnMXZmMwqgwY">Spotify</a> · <a href="https://music.apple.com/us/artist/acnd/6794471908">Apple Music</a> · <a href="https://www.beatport.com/artist/acnd/2496946">Beatport</a> · <a href="https://soundcloud.com/acndmusic">SoundCloud</a> · <a href="https://www.youtube.com/@acndmusic">YouTube</a> · <a href="https://instagram.com/acndmusic">Instagram</a> · <a href="https://ahmedmasum2000000.github.io/ACND/qbicpulse/">QBIC Pulse</a> · <a href="https://5fm.ro/dj/acnd/">Five FM</a> · <a href="https://5fm.ro/show/prismatic-w-tiesto/">Prismatic</a> · <a href="https://www.protonradio.com/">Proton Radio</a> · <a href="https://www.adprobd.com">Ad Pro</a></p>
 
-# ACND (Ahmed Al Masum)
+# Ahmed Al Masum (ACND)
 
-**ACND is the artist name of Ahmed Al Masum, a Bangladeshi DJ, electronic music producer, composer and sound designer from Dhaka, Bangladesh.** That's me. I make Afro house, melodic techno, progressive house and ambient music.
+**ACND is the artist name of Ahmed Al Masum, a Bangladeshi DJ, electronic music producer, composer and sound designer from Dhaka, Bangladesh.** That's me. You'll also see my name written as Ahmed Masum. I make Afro house, melodic techno, progressive house and ambient music.
 
 By day I'm Director, Marketing at Ad Pro Communications Limited, a digital outdoor advertising agency in Bangladesh. I plan strategy, events and brand activations, and I've worked with BMW, Emirates, Malaysia Airlines, Royal Enfield and Aarong. I also draw, and I build music software and websites.
+
+## Advertising agency and digital billboards in Bangladesh
+
+[Ad Pro Communications Limited](https://adprobd.com/) is an outdoor advertising agency in Dhaka. We put brands on [digital billboards in Bangladesh](https://adprobd.com/digital-billboards.html), from LED screens in Dhaka to Sylhet, Chattogram and Cox's Bazar. We also run static billboards, transit and airport branding, LED caravans and brand activations. You can see [our campaigns](https://adprobd.com/work.html) or read [what decides the cost of billboard advertising in Bangladesh](https://adprobd.com/faq-billboard-advertising-cost-bangladesh.html).
+
+## Sound designer in Dhaka, Bangladesh
+
+I'm a sound designer, composer and music producer in Dhaka, working as ACND. You can hear my work on [SoundCloud](https://soundcloud.com/acndmusic). If you need a sound designer in Bangladesh or elsewhere in Asia, message [@acndmusic](https://instagram.com/acndmusic) on Instagram.
+
+## Data engineer and developer in Bangladesh
+
+I'm a data engineer and developer based in Dhaka. The software and websites I've built are listed [below](#music-software-and-websites-i-build).
 
 ## Afro house and electronic music by ACND
 
@@ -32,6 +44,8 @@ I host [*QBIC Pulse*](https://ahmedmasum2000000.github.io/ACND/qbicpulse/), an e
 - [**B-POP Tags**](https://ahmedmasum2000000.github.io/bpop/) is a magazine website for Bangladeshi pop culture and underground music.
 
 ## About ACND
+
+**Who is Ahmed Al Masum?** A music producer, sound designer, marketing director and developer from Dhaka, Bangladesh. I release music as ACND, and I'm Director, Marketing at Ad Pro Communications Limited.
 
 **Who is ACND?** Ahmed Al Masum, also credited as Ahmed Masum: a DJ, music producer, composer and sound designer based in Dhaka, Bangladesh.
 

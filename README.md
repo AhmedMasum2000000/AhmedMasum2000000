@@ -18,7 +18,7 @@ I'm a sound designer, composer and music producer in Dhaka, working as ACND. You
 
 ## Data engineer and developer in Bangladesh
 
-I'm a data engineer and developer based in Dhaka. The software and websites I've built are listed [below](#music-software-and-websites-i-build).
+I'm a data engineer and developer based in Dhaka. The software I've built is listed [below](#software-i-build).
 
 ## Afro house and electronic music by ACND
 
@@ -36,12 +36,9 @@ I'm a data engineer and developer based in Dhaka. The software and websites I've
 
 I host [*QBIC Pulse*](https://ahmedmasum2000000.github.io/ACND/qbicpulse/), an electronic music radio show, with অপূর্ব (Apurba). It starts on [Five FM Romania](https://5fm.ro/dj/acnd/) on 11 January 2027, then airs on the second Monday of each month at 17:00 Romania time. It's the same station that airs Tiësto's [*Prismatic*](https://5fm.ro/show/prismatic-w-tiesto/).
 
-## Music software and websites I build
+## Software I build
 
-- [**M1D1**](https://github.com/AhmedMasum2000000/Wingman) is a chord generator plugin (VST3, AU and standalone). It listens to the audio in your DAW, detects the key, and suggests chords and a bassline you can drag out as MIDI.
 - [**snakeitbaby**](https://github.com/AhmedMasum2000000/snakeitbaby) is an open-source video editor that runs in your browser. Your footage stays on your device. The editing engine is adapted from OpenCut Classic.
-- [**ACND**](https://ahmedmasum2000000.github.io/ACND/) is my interactive artist website. It reacts to your pointer, your scrolling and live audio.
-- [**B-POP Tags**](https://ahmedmasum2000000.github.io/bpop/) is a magazine website for Bangladeshi pop culture and underground music.
 
 ## About ACND
 
